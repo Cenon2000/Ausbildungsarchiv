@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bericht: Mainboard</title>
+  <link rel="stylesheet" href="monatsberichte_text.css" />
+  <script src="/scripts/theme.js"></script>
+</head>
+<body>
+  <!-- Header ----------------------Beinhaltet: Logo, Suchleiste und Menubutton----------------------------------->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <!-- Logo -->
+      <a class="logo" href="index.html" aria-label="Startseite">
+        <div class="logo-mark" aria-hidden="true">A</div>
+      </a>
+
+      <!-- Suche -->
+      <form class="search" role="search" aria-label="Seitensuche" action="#" method="get">
+        <label class="sr-only" for="q">Suche</label>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8" fill="var(--icon-fill)"/>
+        </svg>
+        <input id="q" name="q" type="search" placeholder="Suche..." autocomplete="off" />
+        <div class="search-suggestions" id="search-suggestions"></div>
+      </form>
+
+      <!-- Menü -->
+      <details class="menu">
+        <summary class="menu-btn" aria-haspopup="menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </summary>
+        <nav class="dropdown" role="menu" aria-label="Hauptmenü">
+          <a href="projekte.html" role="menuitem">Projekte</a>
+          <div class="divider" aria-hidden="true"></div>
+          <a href="monatsberichte.html" role="menuitem">Monatsberichte</a>
+          <div class="divider" aria-hidden="true"></div>
+          <a href="settings.html" role="menuitem">Einstellungen</a>
+        </nav>
+      </details>
+
+    </div>
+  </header>
+
+  <!--Hauptinhalt der Seite-------------------------------------------------------------------------------------->
+  <main class="container">
+
+    <!--Toolbar oben-->
+    <section class="hero hero-toolbar no-print">
+
+      <!--Zurück-->
+      <a href="monatsberichte.html" class="icon-btn" aria-label="Zurück">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20 12H6M10 6l-6 6 6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+
+      <div class="spacer"></div>
+
+      <!-- PDF -->
+      <a href="PDFS/CPU.pdf" download class="icon-btn" aria-label="Als PDF herunterladen">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none">
+          <!-- Pfeil nach unten -->
+          <path d="M12 3v12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M7 10l5 5 5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Linie unten -->
+          <path d="M5 21h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+
+    </section>
+
+    <!--Text--------------------------------------------------------------------------------------------------------------------------------->
+    <section class="hero">
+      <h1>Mainboard</h1>
+      <hr>
+      <h2>1. Einleitung</h2>
+      <h3>1.1 Was ist ein Mainboard?</h3>
+      <p>Das Mainboard oder auch Motherboard genannt ist die Hauptplatine eines Computers. Es verbindet alle anderen Komponenten miteinander 
+          damit diese untereinander kommunizieren können. Das Mainboard bildet das Rickard eines PCs. </p>
+      <br>
+      <h2>2. Aufgaben und Funktion</h2>
+      <p>Die Hauptaufgabe eines Mainboards ist, alle Komponenten eines PCs zu verbinden und mit Strom zu versorgen. Das Mainboard verbindet CPU, GPU, RAM, Festplatten, Kühlung usw. 
+          Außerdem regelt es die Stromversorgung der Komponenten, wenn diese nicht direkt am Netzteil hängen. Außerdem gibt es auf dem Mainboard einen kleinen Speicherchip (EPROM) auf 
+          dem Das BIOS oder UEFI gespeichert ist und welches den PC beim Einschalten startet und überprüft, ob alle Teile funktionieren.</p>
+      <br>
+      <h2>3. Aufbau eines Mainboards</h2>
+      <h3>3.1 CPU-Sockel</h3>  
+      <p>Auf dem Sockel wird die CPU eingesetzt. Er ist einer der wichtigsten Bestandteile des Mainboards, weil ohne einen Passenden Sockel kann die CPU nicht montiert werden. 
+          Es gibt je nach Hersteller verschiedenen CPU-Sockeltypen:</p>
+      <br>
+      <!--Tabelle-------------------------------------------------------->
+      <table class="info-table">
+
+        <!--Spaltenüberschrift-->
+        <thead>
+
+          <!--Zeile der Spaltenüberschrift-->
+          <tr>
+            <th>Hersteller</th>
+            <th>Sockeltyp</th>
+            <th>Passende CPUs</th>
+          </tr>
+        </thead>
+
+        <!--Tabelleninhalt-->
+        <tbody>
+          <tr>
+            <td data-label="Hersteller">Intel</td>
+            <td data-label="Sockeltyp">LGA1200</td>
+            <td data-label="Passende CPUs">Intel Core 10./11. Gen</td>
+          </tr>
+          <tr>
+            <td data-label="Hersteller"></td>
+            <td data-label="Sockeltyp">LGA1700</td>
+            <td data-label="Passende CPUs">Intel Core 12.–14. Gen</td>
+          </tr>
+          <tr>
+            <td data-label="Hersteller">AMD</td>
+            <td data-label="Sockeltyp">AM4</td>
+            <td data-label="Passende CPUs">Ryzen 1000–5000-Serie</td>
+          </tr>
+          <tr>
+            <td data-label="Hersteller"></td>
+            <td data-label="Sockeltyp">AM5</td>
+            <td data-label="Passende CPUs">Ryzen 7000-Serie (neuer)</td>
+          </tr>
+        </tbody>
+      </table>
+      <br>
+      <p>Es gibt zwei verschiedene Sockeltypen, LGA (Land Grid Array) – z.B. bei Intel und PGA (Pin Grid Array) – z.B. bei AMD. Bei LGA befinden 
+          sich die Kontakt Pins auf dem Sockel selbst und die CPU hat glatte Kontaktflächen, was das Risiko, beim Einbau einen der empfindlichen Pins 
+          zu verbiegen, verringert. Bei PGA befinden sich die Pins an der CPU und der Sockel hat kleine Löcher, in die die Pins gesteckt werden.</p>
+      <h3>3.2	RAM-Steckplätze</h3>
+      <p>RAM- Steckplätze sind Anschlüsse auf dem Mainboard in die Die RAM- Riegel gesteckt werden. Ein Mainboard hat in der Regel 2 oder 4 solcher 
+          Steckplätze doch bei Größeren Mainboards können es auch 8 oder mehr sein. Die Steckplätze befinden sich in der Nähe des CPU- Sockels, sind lang, 
+          schmal und haben an einer Seite einen Hebel, mit dem man den eingesteckten Riegel wieder aus seinem Steckplatz entfernen kann. Beim Einbau von RAM- Riegeln 
+          auf das Mainboard sollte man darauf achten, dass für den Dual-Channel-Betrieb die Richtigen Slots besteckt, werden müssen. Also muss man beispielsweise bei 
+          4 Steckplätzen und 2 Riegeln je nach Anleitung Slot 1 und 3 oder 2 und 4 bestecken. </p>
+      <h3>3.3 PCIe-Steckplätze</h3>
+      <p>PCIe- Steckplätze (PCIe = Peripheral Component Interconnect Express) sind Erweiterungsplätze auf dem Mainboard in denen man Komponenten wie Grafikkarten, 
+          Soundkarten, Netzwerkkarten, Capture Cards und M.2- Adapter für SSDs einstecken kann. Es gibt verschiedene PCIe- Steckplatzgrößen, was vor allem an den 
+          unterschiedlich vielen Datenleitungen (Lanes) liegt:</p>
+      <br>
+      <!--Tabelle-------------------------------------------------------->
+      <table class="info-table">
+
+        <!--Spaltenüberschrift-->
+        <thead>
+
+          <!--Zeile der Spaltenüberschrift-->
+          <tr>
+            <th>Steckplatz</th>
+            <th>Lanes</th>
+            <th>Verwendung</th>
+          </tr>
+        </thead>
+
+        <!--Tabelleninhalt-->
+        <tbody>
+          <tr>
+            <td data-label="Steckplatz">PCIe x1</td>
+            <td data-label="Lanes">1 Lane</td>
+            <td data-label="Verwendung">Soundkarten, USB-Erweiterung, kleine Netzwerkkarten</td>
+          </tr>
+          <tr>
+            <td data-label="Steckplatz">PCIe x4</td>
+            <td data-label="Lanes">4 Lanes</td>
+            <td data-label="Verwendung">SSDs (z. B. M.2-Adapter), schnelle Netzwerkkarten</td>
+          </tr>
+          <tr>
+            <td data-label="Steckplatz">PCIe x8</td>
+            <td data-label="Lanes">8 Lanes</td>
+            <td data-label="Verwendung">Teilweise für GPUs, RAID-Controller</td>
+          </tr>
+          <tr>
+            <td data-label="Steckplatz">PCIe x16</td>
+            <td data-label="Lanes">16 Lanes</td>
+            <td data-label="Verwendung">Grafikkarten, Hochleistungsgeräte</td>
+          </tr>
+        </tbody>
+      </table>
+      <br>
+      <p>Neben verschiedenen PCIe- Steckplatzgrößen gibt es auch verschiedene PCIe- Generationen, welche sich vor allem durch ihre Übertragungsrate unterscheiden:</p>
+      <br>
+      <!--Tabelle-------------------------------------------------------->
+      <table class="info-table">
+
+        <!--Spaltenüberschrift-->
+        <thead>
+
+          <!--Zeile der Spaltenüberschrift-->
+          <tr>
+            <th>Generation</th>
+            <th>Übertaktung in GB/s</th>
+          </tr>
+        </thead>
+
+        <!--Tabelleninhalt-->
+        <tbody>
+          <tr>
+            <td data-label="Generation">PCIe 3.0 x16</td>
+            <td data-label="Übertaktung in GB/s">16 GB/s</td>
+          </tr>
+          <tr>
+            <td data-label="Generation">PCIe 4.0 x16</td>
+            <td data-label="Übertaktung in GB/s">32 GB/s</td>
+          </tr>
+          <tr>
+            <td data-label="Generation">PCIe 5.0 x16</td>
+            <td data-label="Übertaktung in GB/s">64 GB/s</td>
+          </tr>
+        </tbody>
+      </table>
+      <br>
+      <h3>3.4 Anschlüsse</h3>
+      <p>Der wichtigste Anschluss für das Mainboard ist der Stromanschluss. Das Stromkabel hat meistens 24 Pins und verbindet das Netzteil 
+          mit dem Mainboard, um den Grundstrom für das gesamte Board zu liefern. Der 4- oder 8- Pin Stromanschluss befindet sich in der Nähe 
+          des CPU-Sockels und kommt ebenfalls vom Netzteil, es versorgt nur den Prozessor mit zusätzlichem Strom. Ein Mainboard verfügt außerdem 
+          auch noch über SATA- Anschlüsse (flach, L- Förmig) an denen HDDs, SSDs, oder DVD- Laufwerke angeschlossen werden können. Auf dem Mainboard 
+          befinden sich auch ein oder mehrere M.2- Anschlüsse, die sich direkt auf dem Mainboard befinden und an denen man M.2 SSDs anschließen kann. 
+          Auch die Front- Panel- Anschlüsse (Power- Button, LEDs, Resett, USB, Audio) müssen mit dem Mainboard verbunden werden, dass passiert über 
+          kleine Pins am unteren Rand des Mainboards. </p>
+      <h3>3.5	Chipsatz und BIOS/UEFI</h3>
+      <p>Der Chipsatz ist ein spezieller Steuerungschip auf dem Mainboard, der entscheidet, wie die einzelnen Komponenten miteinander kommunizieren. 
+          Er verwaltet die Datenwege zwischen CPU, RAM, PCIe- Geräten, USB usw. und bestimmt welche Funktionen und Anschlüsse das Mainboard unterstützt. 
+          Das BIOS (Basic Input/Output System) bzw. das Modernere UEFI (Unified Extensible Firmware Interface) ist Startsoftware des PCs und befindet sich 
+          in einem Chip (EPROM) auf dem Mainboard. BIOS/UEFI Startet den PC und prüft ob alle Komponenten korrekt erkannt werden und vorbereitet sind. 
+          Unterschiede zwischen BIOS und UEFI sind das Alter, Bedienung, Sicherheit und Startzeiten. BIOS gibt es seit den 1980er Jahren und wird seit 2010 
+          durch das Modernere UEFI ersetzt. Auch was die Bedienung des interface angeht, ist UEFI wesentlich einfacher aufgrund seiner Grafischen Darstellung 
+          und der Bedienung mit der Maus. Ebenfalls bietet UEFI die Secure Boot Möglichkeit, die sicherstellt, dass beim Start des Computers nur Vertrauenswürdige 
+          Software geladen wird, um Mailware und Ander Bedrohungen zu vermeiden. Außerdem führt UEFI einen schnelleren Systemstart als BIOS durch. Das BIOS/UEFI 
+          bietet auch eine Vielzahl an Einstellungsmöglichkeiten, wie das Ändern der Boot Reihenfolge, das Aktivieren/deaktivieren von Komponenten, RAM- Takt oder 
+          CPU- Funktionen ändern, Lüftersteuerung und bei unterstütztem Chipsatz auch Overclocking.</p>
+      <br>
+      <h2>4.	Arten von Mainboards</h2>
+      <p>Der Formfaktor eines Mainboards beschreibt die Physische Größe, die Anordnung der Anschlüsse und Bohrlöcher sowie, welche Komponenten es aufnehmen kann.</p>
+      <br>
+      <p>Die wichtigsten Formfaktoren sind:</p>
+      <br>
+      <!--Tabelle-------------------------------------------------------->
+      <table class="info-table">
+
+        <!--Spaltenüberschrift-->
+        <thead>
+
+          <!--Zeile der Spaltenüberschrift-->
+          <tr>
+            <th>Formfaktor</th>
+            <th>Größe</th>
+            <th>Beschreibung</th>
+          </tr>
+        </thead>
+
+        <!--Tabelleninhalt-->
+        <tbody>
+          <tr>
+            <td data-label="Formfaktor">ATX</td>
+            <td data-label="Größe">30,5 x 24,4 cm</td>
+            <td data-label="Beschreibung">Standartgroße für Gaming und Desktop PCs</td>
+          </tr>
+          <tr>
+            <td data-label="Formfaktor">Micro-ATX (mATX)</td>
+            <td data-label="Größe">24,4 x 24,4 cm</td>
+            <td data-label="Beschreibung">Etwas kleiner als ATX, günstiger, meist weniger Anschlüsse</td>
+          </tr>
+          <tr>
+            <td data-label="Formfaktor">Mini-ITX</td>
+            <td data-label="Größe">17 x 17 cm</td>
+            <td data-label="Beschreibung">Sehr klein, ideal für kompakte Gehäuse oder Mini PCs</td>
+          </tr>
+          <tr>
+            <td data-label="Formfaktor">E-ATX (Extended ATX)</td>
+            <td data-label="Größe">30,5 x 33 cm</td>
+            <td data-label="Beschreibung">Größer als ATX, für High-End-Systeme mit mehreren Grafikkarten</td>
+          </tr>
+          <tr>
+            <td data-label="Formfaktor">XL-ATX / SSI-EEB</td>
+            <td data-label="Größe">Noch größer</td>
+            <td data-label="Beschreibung">Eher selten, für Workstations und Server</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+  
+  <!--Schlusszeile der Seite mit Rechtlichem und Informationen--------------------------------------------------->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2025 Dein Firmenname. Alle Rechte vorbehalten.</p>
+      <nav class="footer-nav">
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+        <a href="#">Kontakt</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!--Java Skript für die Steuerung des Menus-->
+  <script>
+  document.addEventListener("click", function(e) {
+    document.querySelectorAll(".menu[open]").forEach(menu => {
+      const summary = menu.querySelector("summary");
+
+      if (!menu.contains(e.target)) {
+        menu.removeAttribute("open");
+      }
+    });
+  });
+  </script>
+
+  <!--Java Skript Einbindung um auf anderen Seiten nach Suchbegriffe zu finden-->
+  <script src="scripts/site-search.js"></script>
+
+  <!--Java Skript Einbindung um beim anklicken eines Suchbegriffes an genau diese Stelle inerhalb aller Seiten zu Springen-->
+  <script src="scripts/jump-to.js"></script>
+
+
+  <script>
+    document.getElementById('btn-print')?.addEventListener('click', () => {
+      window.print();
+    });
+  </script>
+
+</body>
+</html>

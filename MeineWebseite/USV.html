@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bericht: USV</title>
+  <link rel="stylesheet" href="monatsberichte_text.css" />
+  <script src="/scripts/theme.js"></script>
+</head>
+<body>
+  <!-- Header ----------------------Beinhaltet: Logo, Suchleiste und Menubutton----------------------------------->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <!-- Logo -->
+      <a class="logo" href="index.html" aria-label="Startseite">
+        <div class="logo-mark" aria-hidden="true">A</div>
+      </a>
+
+      <!-- Suche -->
+      <form class="search" role="search" aria-label="Seitensuche" action="#" method="get">
+        <label class="sr-only" for="q">Suche</label>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8" fill="var(--icon-fill)"/>
+        </svg>
+        <input id="q" name="q" type="search" placeholder="Suche..." autocomplete="off" />
+        <div class="search-suggestions" id="search-suggestions"></div>
+      </form>
+
+      <!-- Menü -->
+      <details class="menu">
+        <summary class="menu-btn" aria-haspopup="menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </summary>
+        <nav class="dropdown" role="menu" aria-label="Hauptmenü">
+          <a href="projekte.html" role="menuitem">Projekte</a>
+          <div class="divider" aria-hidden="true"></div>
+          <a href="monatsberichte.html" role="menuitem">Monatsberichte</a>
+          <div class="divider" aria-hidden="true"></div>
+          <a href="settings.html" role="menuitem">Einstellungen</a>
+        </nav>
+      </details>
+
+    </div>
+  </header>
+
+  <!--Hauptinhalt der Seite-------------------------------------------------------------------------------------->
+  <main class="container">
+
+    <!--Toolbar oben-->
+    <section class="hero hero-toolbar no-print">
+
+      <!--Zurück-->
+      <a href="monatsberichte.html" class="icon-btn" aria-label="Zurück">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20 12H6M10 6l-6 6 6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+
+      <div class="spacer"></div>
+
+      <!-- PDF -->
+      <a href="PDFS/CPU.pdf" download class="icon-btn" aria-label="Als PDF herunterladen">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none">
+          <!-- Pfeil nach unten -->
+          <path d="M12 3v12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M7 10l5 5 5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Linie unten -->
+          <path d="M5 21h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+
+    </section>
+
+    <!--Text--------------------------------------------------------------------------------------------------------------------------------->
+    <section class="hero">
+      <h1>USV</h1>
+      <hr>
+      <h2>1. Einleitung</h2>
+      <h3>1.1 Was ist eine USV?</h3>
+      <p>Eine USV ist eine Unterbrechungsfreie Stromversorgung (USV) (englisch: UPS = Uninterruptible power Supply). Sie sorgt im Falle eines 
+          Stromausfalls dafür, dass Computer und Server nicht herunterfahren und gleicht Spannungsschwankungen aus, um Systeme und Laufende Anwendungen 
+          nicht zu stören, sie stellt sofort Ersatzstrom aus einem eigenen Akku bereit um laufende Geräte vor Datenverlust, Schäden durch Stromschwankungen, 
+          plötzliches Herunterfahren und Hardware- Defekt zu schützen.</p>
+      <br>
+      <h2>2. Arten von USVs</h2>
+      <h3>2.1 Offline/Standby-USV</h3>
+      <p>Eine Offline/ Standby-USV ist die Standard USV, welche im Standby betrieb läuft und ihr Akkus Lädt. Kommt es zu einem Stromausfall 
+          schaltet die USV innerhalb von 2-10ms auf Batteriebetrieb um, dass reicht, um laufende Prozesse abzubrechen, zu Speichern und angeschlossene 
+          Geräte ordnungsgemäß abzuschalten. Die Offline/Standby-USV versorgt angeschlossenen Geräte nicht grundsätzlich mit Strom und kann auch keine 
+          Spannungsschwankungen ausgleichen.</p>
+      <h3>2.2 Line-Interactive-USV</h3>
+      <p>Eine Line-Interactive-USV ist eine unterbrechungsfreie Stromversorgung, die Geräte nicht nur bei Stromausfall schützt, sondern auch Spannungsschwankungen 
+          automatisch ausgleicht, ohne sofort auf Akkubetrieb umzuschalten. Im Gegensatz zur Offline-USV versorgt diese, angeschlossene Geräte direkt mit Strom und 
+          schaltet sich nicht einfach bei einem Stromausfall dazu, sondert wechselt innerhalb von 2-5ms den Stromautput auf Akku. </p>
+      <h3>2.3 Online-USV</h3>
+      <p>Eine Online-USV (auch Double-Conversion-USV genannt) ist ständig aktiv und versorgt mit ihrem Akku und Wechselrichter angeschlossene Geräte dauerhaft 
+          mit gleichmäßigem Strom, egal ob Stromausfall ist oder nicht. Bei einem Stromausfall laufen alle Geräte Problemlos weiter, weil der Akku als Ständiger 
+          Puffer dient und nicht erst von Netz- auf Akkubetrieb umgeschaltet werden muss.</p>
+      <br>
+      <h2>3. Einsatzgebiete</h2>
+      <p>Offline-USVs werden oft im Privatbereich für Office-PCs, Router und NAS, Drucker, Scanner usw. verwendet, weil sie günstiger sind und Geräte bei 
+          gelegentlichen Stromausfällen schützen können. Sie bieten jedoch keinen Schutz vor Spannungsschwankungen und aufgrund einer kleinen Umschaltverzögerung 
+          können empfindliche Geräte trotzdem Abstürzen. Line-Interactive-USVs sind eher für kleine Büros, Workstations oder Grafik PCs, Netzwerkspeicher, Router, 
+          Switches in Kleinunternehmen geeignet, weil sie einen guten Schutz vor Stromausfällen und Spannungsschwankungen bieten und dafür ein gutes Preis- Leistungs- Verhältnis 
+          für semi-professionelle Nutzung haben. Sie sind aber nicht für sehr empfindliche Systeme geeignet dar immer noch eine Umschaltzeit von 2-5ms vorliegt. Online-USVs 
+          sind perfekt für Rechenzentren, Kliniken, Labore, Banken, Behörden, Industrieanlagen und Kritische Server-Infrastruktur geeignet, weil sie dauerhaft gleichmäßigen 
+          Strom liefern und im Falle eines Stromausfalls nicht Umschalten müssen. Dafür sind sie aber die Teuersten USVs was Anschaffung und unterhalt betrifft.</p>
+    </section>
+  </main>
+  
+  <!--Schlusszeile der Seite mit Rechtlichem und Informationen--------------------------------------------------->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2025 Dein Firmenname. Alle Rechte vorbehalten.</p>
+      <nav class="footer-nav">
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+        <a href="#">Kontakt</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!--Java Skript für die Steuerung des Menus-->
+  <script>
+  document.addEventListener("click", function(e) {
+    document.querySelectorAll(".menu[open]").forEach(menu => {
+      const summary = menu.querySelector("summary");
+
+      if (!menu.contains(e.target)) {
+        menu.removeAttribute("open");
+      }
+    });
+  });
+  </script>
+
+  <!--Java Skript Einbindung um auf anderen Seiten nach Suchbegriffe zu finden-->
+  <script src="scripts/site-search.js"></script>
+
+  <!--Java Skript Einbindung um beim anklicken eines Suchbegriffes an genau diese Stelle inerhalb aller Seiten zu Springen-->
+  <script src="scripts/jump-to.js"></script>
+
+
+  <script>
+    document.getElementById('btn-print')?.addEventListener('click', () => {
+      window.print();
+    });
+  </script>
+
+</body>
+</html>

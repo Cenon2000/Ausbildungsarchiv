@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="/scripts/theme.js"></script>
+</head>
+<body>
+  <!-- Header ----------------------Beinhaltet: Logo, Suchleiste und Menubutton----------------------------------->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <!-- Logo -->
+      <a class="logo" href="index.html" aria-label="Startseite">
+        <div class="logo-mark" aria-hidden="true">A</div>
+      </a>
+
+      <!-- Suche -->
+      <form class="search" role="search" aria-label="Seitensuche" action="#" method="get">
+        <label class="sr-only" for="q">Suche</label>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8" fill="var(--icon-fill)"/>
+        </svg>
+        <input id="q" name="q" type="search" placeholder="Suche..." autocomplete="off" />
+        <div class="search-suggestions" id="search-suggestions"></div>
+      </form>
+
+      <!-- Menü -->
+      <details class="menu">
+        <summary class="menu-btn" aria-haspopup="menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </summary>
+        <nav class="dropdown" role="menu" aria-label="Hauptmenü">
+          <a href="projekte.html" role="menuitem">Projekte</a>
+          <div class="divider" aria-hidden="true"></div>
+          <a href="monatsberichte.html" role="menuitem">Monatsberichte</a>
+          <div class="divider" aria-hidden="true"></div>
+          <a href="settings.html" role="menuitem">Einstellungen</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <!--Hauptinhalt der Seite-------------------------------------------------------------------------------------->
+  <main class="container">
+
+    <!--Freistehender Text-->
+    <section class="hero">
+      <h1>Ausbildungsarchiv</h1>
+      <p>Eine Webseine mit all meinen Projekten, Berichten und Sonstigen Dingen</p>
+    </section>
+
+    <!--Bereich in der die Cards (Blockelemente) liegen-->
+    <section class="cards">
+      <article class="card" id="mb-card">
+        <h3>Monatsberichte</h3>
+        <div class="mb-stats">
+          <div class="row">
+            <span class="label">Themen überlegt:</span>
+            <span><strong class="value" id="mb-planned">0</strong> <span class="total">von 36</span></span>
+          </div>
+          <div class="divider" aria-hidden="true"></div>
+          <div class="row">
+            <span class="label">Berichte geschrieben:</span>
+            <span><strong class="value" id="mb-written">0</strong> <span class="total">von 36</span></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Platzhalter-Überschrift 2</h3>
+        <p># Platzhalter----------------------</p>
+      </article>
+      <article class="card">
+        <h3>Platzhalter-Überschrift 3</h3>
+        <p># Platzhalter----------------------</p>
+      </article>
+    </section>
+
+  </main>
+  
+  <!--Schlusszeile der Seite mit Rechtlichem und Informationen--------------------------------------------------->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2025 Dein Firmenname. Alle Rechte vorbehalten.</p>
+      <nav class="footer-nav">
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+        <a href="#">Kontakt</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!--Java Skript für die Steuerung des Menus-->
+  <script>
+  document.addEventListener("click", function(e) {
+    document.querySelectorAll(".menu[open]").forEach(menu => {
+      const summary = menu.querySelector("summary");
+
+      if (!menu.contains(e.target)) {
+        menu.removeAttribute("open");
+      }
+    });
+  });
+  </script>
+
+  <!--Java Skript Einbindung um auf anderen Seiten nach Suchbegriffe zu finden-->
+  <script src="scripts/site-search.js"></script>
+
+  <!--Java Skript Einbindung um beim anklicken eines Suchbegriffes an genau diese Stelle inerhalb aller Seiten zu Springen-->
+  <script src="scripts/jump-to.js"></script>
+
+  <!--Java Skript um geschriebene Berichte und ausgedachte Themen auszulesen-->
+  <script src="scripts/status-monatsberichte.js"></script>
+
+</body>
+</html>

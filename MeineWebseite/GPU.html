@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bericht: GPU</title>
+  <link rel="stylesheet" href="monatsberichte_text.css"/>
+  <script src="/scripts/theme.js"></script>
+</head>
+<body>
+  <!-- Header ----------------------Beinhaltet: Logo, Suchleiste und Menubutton----------------------------------->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <!-- Logo -->
+      <a class="logo" href="index.html" aria-label="Startseite">
+        <div class="logo-mark" aria-hidden="true">A</div>
+      </a>
+
+      <!-- Suche -->
+      <form class="search" role="search" aria-label="Seitensuche" action="#" method="get">
+        <label class="sr-only" for="q">Suche</label>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8" fill="var(--icon-fill)"/>
+        </svg>
+        <input id="q" name="q" type="search" placeholder="Suche..." autocomplete="off" />
+        <div class="search-suggestions" id="search-suggestions"></div>
+      </form>
+
+      <!-- Menü -->
+      <details class="menu">
+        <summary class="menu-btn" aria-haspopup="menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </summary>
+        <nav class="dropdown" role="menu" aria-label="Hauptmenü">
+          <a href="projekte.html" role="menuitem">Projekte</a>
+          <div class="divider" aria-hidden="true"></div>
+          <a href="monatsberichte.html" role="menuitem">Monatsberichte</a>
+          <div class="divider" aria-hidden="true"></div>
+          <a href="settings.html" role="menuitem">Einstellungen</a>
+        </nav>
+      </details>
+
+    </div>
+  </header>
+
+  <!--Hauptinhalt der Seite-------------------------------------------------------------------------------------->
+  <main class="container">
+
+    <!--Toolbar oben-->
+    <section class="hero hero-toolbar no-print">
+
+      <!--Zurück-->
+      <a href="monatsberichte.html" class="icon-btn" aria-label="Zurück">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20 12H6M10 6l-6 6 6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+
+      <div class="spacer"></div>
+
+      <!-- PDF -->
+      <a href="PDFS/GPU.pdf" download class="icon-btn" aria-label="Als PDF herunterladen">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none">
+          <!-- Pfeil nach unten -->
+          <path d="M12 3v12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M7 10l5 5 5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Linie unten -->
+          <path d="M5 21h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+
+    </section>
+    
+    <!--Text------------------------------------------------------------------------------------------------------------------------------------------------------------------------------>
+    <section class="hero">
+      <h1>GPU</h1>
+      <hr>
+      <h2>1. Einleitung</h2>
+      <h3>1.1	Was ist eine GPU?</h3>
+      <p>GPU steht für Graphics Processing Unit und sind oft in Form von Grafikkarten im Computer zu finden. GPUs wurden ursprünglich entwickelt, um Grafik und Bildberechnungen zu 
+          beschleunigen. Eine GPU hat viele tausend kleinere und einfachere Rechenkerne, die besonders gut für extreme Parallelberechnung geeignet ist, das heißt sie kann viele gleiche 
+          Aufgaben gleichzeitig berechnen z.B. 1000 Pixel gleichzeitig berechnen.</p>
+      <br>
+      <h2>2. Aufbau der GPU</h2>
+      <p>Eine GPU besteht aus vielen hundert bis zu mehreren Tausend rechenkernen, sie berechnen für gewöhnlich alles grafische, wie Pixel, Schatten und Farben aber auch daten für KI. 
+          Dedizierte Grafikkarten haben mehr VRAM als Prozessor integrierte GPUs. Der VRAM ist so zu sagen das Materiallager der GPU, dort liegen beispielsweise Bilder, Texturen, Modelle 
+          oder Daten die schnell gebraucht werden. Moderne Grafikkarten haben oft 8-24 oder auch mehr Gigabyte an VRAM.  Außerdem verfügt die GPU auch über Caches um Daten lokal zu puffern 
+          und um Zugriffe auf den langsameren VRAM zu reduzieren.</p>
+      <br>
+      <h2>3. Arten von GPUs</h2>
+      <h3>3.1	Integrierte und dedizierte GPUs</h3>
+      <p>Integrierte GPUs sind direkt im Prozessor integriert und nutzen den normalen RAM des Systems, sie haben also keinen eigenen VRAM. Integrierte GPUs reichen für den Alltag, also 
+          für Office Programme und keine Grafikintensiven Anwendungen. Außerdem ist der Energieverbrauch sehr sparsam also eignen sie sich gut für Laptops, Tablets und Smartphones. Sie 
+          sind außerdem sehr kostengünstig, weil im Gegensatz zur dedizierten GPU keine zusätzliche Hardware benötigt wird. Dedizierte GPUs sind hingegen eigene separate Grafikkarten mit 
+          eigenem VRAM. Sie haben wesentlich mehr Leistung als integrierte GPUs und eignen sich daher nicht nur für Alltägliche Anwendungen, sondern auch für Gaming und 3D Rendering. Die 
+          Nachteile sind jedoch ein viel höherer Stromverbrauch, weil sie zum einen mehr Leistung haben und zum anderen eine eigene Kühlung brauchen. Außerdem sind sie deutlich teurer als 
+          Integrierte GPUs und nehmen viel mehr platzt im PC weg dar es sich um eine eigene und oft Sperrigste Hardwarekomponente handelt.</p>
+      <h3>3.2	Unterschiede zwischen verschiedenen GPUs</h3>
+      <p>Es gibt einige Unterschiede von Desktop, Laptop und Smartphones GPUs. Der größte Unterschied zwischen den Grafikkarten ist die Bauform. Desktop PCs besitzen meistens eine 
+          Dedizierte Grafikkarte, welche aufgrund einer eigenen Platine und eigener Kühlung eines der größten Bauteile im PC ist. Außerdem besitzen sie aufgrund des Platzes oft mehr 
+          Rechenkerne als andere GPUs und sind dadurch leistungsstärker. In Laptops werden oft CPU integrierte oder kleinere separate Grafikkarten, welche jedoch auch auf der Platine 
+          liegen, eingebaut. Sie sind weniger leistungsstark und sind eher auf Energieeffizienz und Akkuauslastung optimiert. GPUs in Smartphones sind vom Aufbau ähnlich zu Desktop GPUs 
+          aber bieten noch weniger Leistung, was natürlich an einem Kleinerem Akku und geringeren Rechen Anforderungen liegt.</p>
+    </section>
+
+  </main>
+
+  <!--Schlusszeile der Seite mit Rechtlichem und Informationen--------------------------------------------------->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2025 Dein Firmenname. Alle Rechte vorbehalten.</p>
+      <nav class="footer-nav">
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+        <a href="#">Kontakt</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!--Java Skript für die Steuerung des Menus-->
+  <script>
+  document.addEventListener("click", function(e) {
+    document.querySelectorAll(".menu[open]").forEach(menu => {
+      const summary = menu.querySelector("summary");
+
+      if (!menu.contains(e.target)) {
+        menu.removeAttribute("open");
+      }
+    });
+  });
+  </script>
+
+  <!--Java Skript Einbindung um auf anderen Seiten nach Suchbegriffe zu finden-->
+  <script src="scripts/site-search.js"></script>
+
+  <!--Java Skript Einbindung um beim anklicken eines Suchbegriffes an genau diese Stelle inerhalb aller Seiten zu Springen-->
+  <script src="scripts/jump-to.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bericht: RAM</title>
+  <link rel="stylesheet" href="monatsberichte_text.css" />
+  <script src="/scripts/theme.js"></script>
+
+</head>
+<body>
+  <!-- Header ----------------------Beinhaltet: Logo, Suchleiste und Menubutton----------------------------------->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <!-- Logo -->
+      <a class="logo" href="index.html" aria-label="Startseite">
+        <div class="logo-mark" aria-hidden="true">A</div>
+      </a>
+
+      <!-- Suche -->
+      <form class="search" role="search" aria-label="Seitensuche" action="#" method="get">
+        <label class="sr-only" for="q">Suche</label>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8" fill="var(--icon-fill)"/>
+        </svg>
+        <input id="q" name="q" type="search" placeholder="Suche..." autocomplete="off" />
+        <div class="search-suggestions" id="search-suggestions"></div>
+      </form>
+
+      <!-- Menü -->
+      <details class="menu">
+        <summary class="menu-btn" aria-haspopup="menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </summary>
+        <nav class="dropdown" role="menu" aria-label="Hauptmenü">
+          <a href="projekte.html" role="menuitem">Projekte</a>
+          <div class="divider" aria-hidden="true"></div>
+          <a href="monatsberichte.html" role="menuitem">Monatsberichte</a>
+          <div class="divider" aria-hidden="true"></div>
+          <a href="settings.html" role="menuitem">Einstellungen</a>
+        </nav>
+      </details>
+
+    </div>
+  </header>
+
+  <!--Hauptinhalt der Seite-------------------------------------------------------------------------------------->
+  <main class="container">
+
+    <!--Toolbar oben-->
+    <section class="hero hero-toolbar no-print">
+
+      <!--Zurück-->
+      <a href="monatsberichte.html" class="icon-btn" aria-label="Zurück">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20 12H6M10 6l-6 6 6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+
+      <div class="spacer"></div>
+
+      <!-- PDF -->
+      <a href="PDFS/RAM.pdf" download class="icon-btn" aria-label="Als PDF herunterladen">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none">
+          <!-- Pfeil nach unten -->
+          <path d="M12 3v12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M7 10l5 5 5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Linie unten -->
+          <path d="M5 21h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+
+    </section>
+
+    <!--Text und Tabelle---------------------------------------------------------------------------------------------------------------------------------->
+    <section class="hero">
+      <h1>RAM</h1>
+      <hr>
+      <h2>1. Einleitung</h2>
+      <h3>1.1	Was ist Ram?</h3>
+      <p>Random Access Memory, Arbeitsspeicher oder auch RAM ist eine Art temporärer Zwischenspeicher. RAM ist ein flüchtiger 
+          Speicher, denn alle daten im RAM verloren gehen, wenn der Computer ausgeschaltet wird. Um Prozesse schneller zu verarbeiten, 
+          legt der Prozessor relevante daten im RAM ab.</p>
+      <br>
+      <h2>2. Arten von RAM</h2>
+      <h3>2.1	DRAM und SRAM</h3>
+      <p>DRAM, Dynamic Random Access Memory ist die am meisten verbreitete Form des Arbeitsspeichers. DRAM hat eine hohe speicherdichte 
+          also können viele GBs auf wenig platzt verbaut werden. Außerdem ist es günstiger als andere RAM-Typen z.B. SRAM. Dafür ist 
+          DRAM langsamer als andere RAM- Typen, weil die Refresh Zyklen zeit kosten. DRAM wird als hauptsächlich in PCs, Laptops und 
+          Smartphones eingesetzt. Es gibt Spezielle Varianten wie DDR4/DDR5, GDDR und HBM die für bestimmte Anwendungen optimiert sind. 
+          DDR wird in normalen Desktop PCs und Servern eingebaut wobei LPDDR oft in Mobilgeräten verwendet wird, weil dieser 
+          stromsparender ist. GDDR und HBM werden in Grafikkarten eingebaut, weil dieser eine hohe Brandbreite bietet. SRAM, Static 
+          Random Access Memory ist im vergleich zum DRAM viel schneller und hat eine kürzere Latenz, außerdem muss SRAM nicht refreshed 
+          werden. SRAM ist viel teurer, weil mehr Transistoren verbaut sind und mehr Platz brauchen. Außerdem hat SRAM eine kleinere 
+          Kapazität. Sie werden meistens in CPU-Caches, also in extrem schnellen Zwischenspeicher auf dem Prozessor, in Registerdateien 
+          und in Puffern von Chips verbaut.</p>
+      <h3>2.2	Entwicklung: DDR – DDR5</h3>
+      <p>Arbeitsspeicher wurde über die letzten 25 Jahre immer schneller, effizienter und kapazitätsstärker. Die folgende Tabelle zeigt die Entwicklung</p>
+      <br>
+      
+      <!--Tabelle-------------------------------------------------------->
+      <table class="info-table">
+
+        <!--Spaltenüberschrift-->
+        <thead>
+
+          <!--Zeile der Spaltenüberschrift-->
+          <tr>
+            <th>Generation</th>
+            <th>Jahr</th>
+            <th>Frequenz</th>
+            <th>Spannung</th>
+            <th>Typische Größe</th>
+          </tr>
+        </thead>
+
+        <!--Tabelleninhalt-->
+        <tbody>
+          <tr>
+            <td data-label="Generation">DDR</td>
+            <td data-label="Jahr">~2000</td>
+            <td data-label="Frequenz">200–400 MT/s</td>
+            <td data-label="Spannung">2,5 V</td>
+            <td data-label="Typische Größe">MB–GB</td>
+          </tr>
+          <tr>
+            <td data-label="Generation">DDR2</td>
+            <td data-label="Jahr">~2003</td>
+            <td data-label="Frequenz">400–1066 MT/s</td>
+            <td data-label="Spannung">1,8 V</td>
+            <td data-label="Typische Größe">bis ~2 GB</td>
+          </tr>
+          <tr>
+            <td data-label="Generation">DDR3</td>
+            <td data-label="Jahr">~2007</td>
+            <td data-label="Frequenz">800–2133 MT/s</td>
+            <td data-label="Spannung">1,5 V</td>
+            <td data-label="Typische Größe">bis ~16 GB</td>
+          </tr>
+            <tr>
+            <td data-label="Generation">DDR4</td>
+            <td data-label="Jahr">~2014</td>
+            <td data-label="Frequenz">1600–3200+ MT/s</td>
+            <td data-label="Spannung">1,2 V</td>
+            <td data-label="Typische Größe">bis ~64 GB</td>
+          </tr>
+          <tr>
+            <td data-label="Generation">DDR5</td>
+            <td data-label="Jahr">~2020</td>
+            <td data-label="Frequenz">4800–8400+ MT/s</td>
+            <td data-label="Spannung">1,1 V</td>
+            <td data-label="Typische Größe">128 GB+</td>
+          </tr>
+        </tbody>
+
+      </table>
+
+      <br>
+      <h2>3. Funktion und Aufbau</h2>
+      <h3>3.1 Flüchtiger Speicher</h3>
+      <p>RAM ist flüchtiger Speicher. In der Informatik versteht man unter Flüchtigem Speicher, dass der Speicher bei einem Stromverlust, also 
+          Stromausfall oder Abschalten, gelöscht werden. Andere Speichermedien wie USB Sticks Festplatten oder SSDs sind Nicht flüchtige Speicher und 
+          speichern daten, auch nachdem sie vom Strom getrennt wurden. Das ist auch der Grund dafür das ein geschriebener Text in Word einfach weg 
+          war, wenn der PC abgestürzt ist, der Text wurde nämlich im RAM gespeichert und wird erst beim Speichern in den Festspeicher übertragen. </p>
+      <h3>3.2 Geschwindigkeit und Leistung</h3>
+      <p>Ein Ausschlag gebender punkt bei der RAM-Geschwindigkeit ist die Taktfrequenz / Datenrate (MT/s). Sie gibt an wie viele Datenübertragungen 
+          pro Sekunde Stattfinden, um so mehr MT/s desto mehr daten fließen (Beispiel: DDR4-3200 3200 MT/s = ~25,6 GB/S (bei 64-bit Bus)). 
+          Die Latenz (CL) gibt die Zeitverzögerung der daten an nachdem sie angefragt wurden. Der DDR4 RAM hat beispielsweise eine Latenz von 16CL und 
+          somit eine Verzögerung von 10ns. Wenn es um den Einfluss von RAM auf die Leistung des PCs geht, kommt es stark darauf an wofür man den PC benutzt. 
+          Bei der Nutzung von Office 
+          Programmen, beim Surfen im Netzt oder beim Streamen von Serien und Filmen hat die RAM- Geschwindigkeit einen kaum spürbaren Einfluss, hier 
+          kommt es eher auf die menge des zu Verfügung stehenden RAMs in GB an. Im Gaming Bereich hat die Geschwindigkeit einen sehr viel höheren 
+          Einfluss, vor allem bei CPUs mit integrierter Grafikeinheit, weil diese keinen eigenen VRAM (Video Random Access Memory) besitzen. Separate 
+          GPUs (Graphics Processor Unit) sind weniger von der RAM- Geschwindigkeit abhängig, da diese einen eigenen VRAM besitzen, dennoch kann eine 
+          Hohe Geschwindigkeit bei CPU intensiven spielen einen spürbaren unterschied machen. Bei Professionellen Anwendungen wie Rendering, 
+          Datenbanken oder Simulationen ist die Geschwindigkeit besonders relevant, weil große Datenmengen kontinuierlich bewegt werden und der PC 
+          viel Leistung brauch.</p>
+      <br>
+      <h2>4. Zukunft und Trends</h2>
+      <h3>4.1	Neue Ram Generation</h3>
+      <p>RAM entwickelt sich immer weiter. Als Nachfolger von DDR5 wird von DDR6 eine Drastisch höhere Geschwindigkeit und deutlich größere Kapazitäten von 
+          bis zu 256 GB pro RAM- Riegel sowie verbesserte Energieeffizienz, insbesondere für die Anwendung in Rechenzentren, im KI Bereich und im 
+          Machine Learning erwartet.</p>
+
+    </section>
+  </main>
+
+  <!--Schlusszeile der Seite mit Rechtlichem und Informationen--------------------------------------------------->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2025 Dein Firmenname. Alle Rechte vorbehalten.</p>
+      <nav class="footer-nav">
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+        <a href="#">Kontakt</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!--Java Skript für die Steuerung des Menus-->
+  <script>
+  document.addEventListener("click", function(e) {
+    document.querySelectorAll(".menu[open]").forEach(menu => {
+      const summary = menu.querySelector("summary");
+
+      if (!menu.contains(e.target)) {
+        menu.removeAttribute("open");
+      }
+    });
+  });
+  </script>
+
+  <!--Java Skript Einbindung um auf anderen Seiten nach Suchbegriffe zu finden-->
+  <script src="scripts/site-search.js"></script>
+
+  <!--Java Skript Einbindung um beim anklicken eines Suchbegriffes an genau diese Stelle inerhalb aller Seiten zu Springen-->
+  <script src="scripts/jump-to.js"></script>
+
+</body>
+</html>

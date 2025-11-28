@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bericht: Hub</title>
+  <link rel="stylesheet" href="monatsberichte_text.css" />
+  <script src="/scripts/theme.js"></script>
+</head>
+<body>
+  <!-- Header ----------------------Beinhaltet: Logo, Suchleiste und Menubutton----------------------------------->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <!-- Logo -->
+      <a class="logo" href="index.html" aria-label="Startseite">
+        <div class="logo-mark" aria-hidden="true">A</div>
+      </a>
+
+      <!-- Suche -->
+      <form class="search" role="search" aria-label="Seitensuche" action="#" method="get">
+        <label class="sr-only" for="q">Suche</label>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8" fill="var(--icon-fill)"/>
+        </svg>
+        <input id="q" name="q" type="search" placeholder="Suche..." autocomplete="off" />
+        <div class="search-suggestions" id="search-suggestions"></div>
+      </form>
+
+      <!-- Menü -->
+      <details class="menu">
+        <summary class="menu-btn" aria-haspopup="menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </summary>
+        <nav class="dropdown" role="menu" aria-label="Hauptmenü">
+          <a href="projekte.html" role="menuitem">Projekte</a>
+          <div class="divider" aria-hidden="true"></div>
+          <a href="monatsberichte.html" role="menuitem">Monatsberichte</a>
+          <div class="divider" aria-hidden="true"></div>
+          <a href="settings.html" role="menuitem">Einstellungen</a>
+        </nav>
+      </details>
+
+    </div>
+  </header>
+
+  <!--Hauptinhalt der Seite-------------------------------------------------------------------------------------->
+  <main class="container">
+
+    <!--Toolbar oben-->
+    <section class="hero hero-toolbar no-print">
+
+      <!--Zurück-->
+      <a href="monatsberichte.html" class="icon-btn" aria-label="Zurück">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20 12H6M10 6l-6 6 6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+
+      <div class="spacer"></div>
+
+      <!-- PDF -->
+      <a href="PDFS/Hub.pdf" download class="icon-btn" aria-label="Als PDF herunterladen">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none">
+          <!-- Pfeil nach unten -->
+          <path d="M12 3v12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M7 10l5 5 5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Linie unten -->
+          <path d="M5 21h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+
+    </section>
+
+    <!--Text----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
+    <section class="hero">
+      <h1>Hub</h1>
+      <hr>
+      <h2>1. Einleitung</h2>
+      <h3>1.1	Was ist ein Hub?</h3>
+      <p>Der Hub ist eine Art veraltete Mehrfachsteckdose für Netzwerkkabel, er sendet alle daten, die rein kommen an alle Ausgänge weiter egal ob sie eigentlich nur an einen 
+          Bestimmten Ausgang müssen. Ein Hub verarbeiten außerdem keine Datenpakete, sondern leitet nur das elektrische Signal weiter.</p>
+      <h3>1.2	Historische Bedeutung</h3>
+      <p>Der Größte unterschied zwischen einem Switch und einem Hub ist, dass der Hub alle daten, die reinkommen auch an alles angeschlossene Gerät weiterleitet und der Switch eingehende 
+          Daten nur an das Vorgesehene Gerät. Der Unterschied zum Router ist, dass der Router mehrere Netzwerke miteinander verbindet, also z.B. das Internet mit dem LAN.</p>
+      <br>
+      <h2>2. Aufgaben und Funktionen</h2>
+      <p>Die Einzige Aufgabe eines Hubs ist sehr einfach, er leitet einfach alles an Daten an alle Ausgänge Gleichzeitig weiter und wird dafür verwendet, um Geräte miteinander zu verbinden.</p>
+      <br>
+      <h2>3. Arten von Hubs</h2>
+      <h3>3.1	Passive, Aktive und intelligente Hubs</h3>
+      <p>Passive hubs sind die einfachste Form, um viele Geräte miteinander zu verbinden. Sie brauchen keinen Stromanschluss, verstärken keine Signale und haben keine Fehlererkennung, 
+          sie leiten einzig und allein elektrische Signale weiter. Aktive Hubs hingegen verfügen über eine eigene Stromversorgung, um eingehende Signale zu verstärken oder neu aufzusetzen. 
+          Intelligente Hubs verfügen über zusätzliche Funktionen wie Netzwerküberwachung und die Fähigkeit Statistiken aufzustellen, Ports ein und ausschalten und einfache Fehlerdiagnosen 
+          durchführen. Der Intelligente hub wird auch als manageable Hub bezeichnet.</p>
+      <br>
+      <h2>4.	Einsatzgebiete</h2>
+      <p>Früher wurden Hubs in kleinen Netzwerken verbaut aber finden heute kaum Anwendungsbereiche, weil heutige daten mängen zu Datenstau und Überlastung führen können.</p>
+      <br>
+      <h2>5.	Vor und Nachteile</h2>
+      <p>Der einzige Vorteil eines Hub ist der geringe Preis und der simple Aufbau. Dennoch überwiegen die Nachteile, weil er zu vielen Datenkollisionen führt und sehr ineffizient ist. 
+          Hub sind Heutzutage nahe zu vollständig durch Switches ersetzt worden, weil diese die Daten wesentlich effizienter managen und gezielt weiter leiten können um Daten Kollisionen 
+          zu vermeiden.</p>
+    </section>
+
+  </main>
+
+  <!--Schlusszeile der Seite mit Rechtlichem und Informationen---------------------------------------------------> 
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2025 Dein Firmenname. Alle Rechte vorbehalten.</p>
+      <nav class="footer-nav">
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+        <a href="#">Kontakt</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!--Java Skript für die Steuerung des Menus-->
+  <script>
+  document.addEventListener("click", function(e) {
+    document.querySelectorAll(".menu[open]").forEach(menu => {
+      const summary = menu.querySelector("summary");
+
+      if (!menu.contains(e.target)) {
+        menu.removeAttribute("open");
+      }
+    });
+  });
+  </script>
+
+  <!--Java Skript Einbindung um auf anderen Seiten nach Suchbegriffe zu finden-->
+  <script src="scripts/site-search.js"></script>
+
+  <!--Java Skript Einbindung um beim anklicken eines Suchbegriffes an genau diese Stelle inerhalb aller Seiten zu Springen-->
+  <script src="scripts/jump-to.js"></script>
+
+</body>
+</html>

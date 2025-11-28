@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Einstellungen</title>
+  <!-- deine bestehende Haupt-CSS -->
+  <link rel="stylesheet" href="settings.css"/>
+</head>
+<body>
+
+  <!-- Leerer Header: bleibt gleich hoch, aber ohne Inhalt -->
+  <header class="site-header">
+    <div class="container header-inner titlebar">
+      <a href="#" class="icon-btn" aria-label="Zurück" onclick="if (history.length > 1) { history.back(); } else { window.location.href='index.html'; } return false;">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none">
+          <path d="M20 12H6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M10 6l-6 6 6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+
+
+      <h1 class="header-title">Einstellungen</h1>
+
+      <!-- unsichtiger Platzhalter, gleiche Breite wie Button, hält den Titel exakt mittig -->
+      <div class="icon-placeholder" aria-hidden="true"></div>
+    </div>
+  </header>
+
+  <main class="container">
+  <section class="settings-section container">
+    <h2 class="settings-title">Darstellung</h2>
+
+    <div class="settings-grid">
+
+    <!-- Farbschema -->
+  <div class="setting-row setting-row--swatches">
+    <div class="setting-meta">
+      <span class="setting-label">Farbschema</span>
+      <p class="setting-help">Wähle, ob das Design hell, dunkel oder Standart angezeigt wird.</p>
+    </div>
+
+    <div class="setting-control">
+      <div class="theme-swatches row" role="radiogroup">
+        <button class="swatch" data-theme="system" aria-label="System" aria-pressed="false" role="radio">
+          <div class="swatch-preview-System">
+            <div class="line"><span class="pill w-55 main"></span><span class="pill w-20 muted"></span><span class="pill w-15 main"></span></div>
+            <div class="line"><span class="pill w-40 accent"></span><span class="pill w-30 main"></span></div>
+            <div class="line"><span class="pill w-35 main"></span><span class="pill w-25 muted"></span><span class="pill w-20 main"></span><span class="pill w-10 accent"></span></div>
+            <div class="line"><span class="pill w-55 main"></span><span class="pill w-20 muted"></span><span class="pill w-15 main"></span></div>
+          </div>
+          <span class="swatch-label">Standart</span>
+        </button>
+
+        <button class="swatch" data-theme="light" aria-label="Hell" aria-pressed="false" role="radio">
+          <div class="swatch-preview-Hell">
+            <div class="line"><span class="pill w-55"></span><span class="pill w-20 muted"></span><span class="pill w-15"></span></div>
+            <div class="line"><span class="pill w-40 accent"></span><span class="pill w-30"></span></div>
+            <div class="line"><span class="pill w-35"></span><span class="pill w-25 muted"></span><span class="pill w-20"></span><span class="pill w-10 accent"></span></div>
+            <div class="line"><span class="pill w-55"></span><span class="pill w-20 muted"></span><span class="pill w-15"></span></div>
+          </div>
+          <span class="swatch-label">Hell</span>
+        </button>
+
+        <button class="swatch" data-theme="dark" aria-label="Dunkel" aria-pressed="false" role="radio">
+          <div class="swatch-preview-Dunkel">
+            <div class="line"><span class="pill w-55"></span><span class="pill w-20 muted"></span><span class="pill w-15"></span></div>
+            <div class="line"><span class="pill w-40 accent"></span><span class="pill w-30"></span></div>
+            <div class="line"><span class="pill w-35"></span><span class="pill w-25 muted"></span><span class="pill w-20"></span><span class="pill w-10 accent"></span></div>
+            <div class="line"><span class="pill w-55"></span><span class="pill w-20 muted"></span><span class="pill w-15"></span></div>
+          </div>
+          <span class="swatch-label">Dunkel</span>
+        </button>
+      </div>
+    </div>
+  </div>
+  </section>
+</main>
+
+
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2025 Dein Firmenname. Alle Rechte vorbehalten.</p>
+      <nav class="footer-nav">
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+        <a href="#">Kontakt</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Theme-Logik -->
+  <script src="scripts/theme.js"></script>
+</body>
+</html>

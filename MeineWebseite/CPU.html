@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bericht: CPU</title>
+  <link rel="stylesheet" href="monatsberichte_text.css" />
+  <script src="/scripts/theme.js"></script>
+</head>
+<body>
+  <!-- Header ----------------------Beinhaltet: Logo, Suchleiste und Menubutton----------------------------------->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <!-- Logo -->
+      <a class="logo" href="index.html" aria-label="Startseite">
+        <div class="logo-mark" aria-hidden="true">A</div>
+      </a>
+
+      <!-- Suche -->
+      <form class="search" role="search" aria-label="Seitensuche" action="#" method="get">
+        <label class="sr-only" for="q">Suche</label>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8" fill="var(--icon-fill)"/>
+        </svg>
+        <input id="q" name="q" type="search" placeholder="Suche..." autocomplete="off" />
+        <div class="search-suggestions" id="search-suggestions"></div>
+      </form>
+
+      <!-- Menü -->
+      <details class="menu">
+        <summary class="menu-btn" aria-haspopup="menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </summary>
+        <nav class="dropdown" role="menu" aria-label="Hauptmenü">
+          <a href="projekte.html" role="menuitem">Projekte</a>
+          <div class="divider" aria-hidden="true"></div>
+          <a href="monatsberichte.html" role="menuitem">Monatsberichte</a>
+          <div class="divider" aria-hidden="true"></div>
+          <a href="settings.html" role="menuitem">Einstellungen</a>
+        </nav>
+      </details>
+
+    </div>
+  </header>
+
+  <!--Hauptinhalt der Seite-------------------------------------------------------------------------------------->
+  <main class="container">
+
+    <!--Toolbar oben-->
+    <section class="hero hero-toolbar no-print">
+
+      <!--Zurück-->
+      <a href="monatsberichte.html" class="icon-btn" aria-label="Zurück">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20 12H6M10 6l-6 6 6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+
+      <div class="spacer"></div>
+
+      <!-- PDF -->
+      <a href="PDFS/CPU.pdf" download class="icon-btn" aria-label="Als PDF herunterladen">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none">
+          <!-- Pfeil nach unten -->
+          <path d="M12 3v12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M7 10l5 5 5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Linie unten -->
+          <path d="M5 21h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+
+    </section>
+
+    <!--Text--------------------------------------------------------------------------------------------------------------------------------->
+    <section class="hero">
+      <h1>CPU</h1>
+      <hr>
+      <h2>1. Einleitung</h2>
+      <h3>1.1 Was ist eine CPU?</h3>
+      <p>Die CPU (Central Processing Unit) oder auch Prozessor ist so zu sagen das Herz des Computers, Smartphones und vielen 
+          anderen Geräten. Der Prozessor steuert alles, was ich Computer passiert. Der arbeitet mit dem Arbeitsspeicher zusammen 
+          um Aktuelle Werte und Programme, mit denen er ableitet, zwischenzuspeichern. Ohne einen Prozessor funktioniert kein Computer.</p>
+      <br>
+      <h2>2. Aufgaben und Funktion</h2>
+      <h3>2.1 Verarbeitung von Befehlen</h3>
+      <p>Eine CPU verarbeitet Befehle immer im gleichen Ablauf, den man Maschinenzyklus nennt. Im ersten Schritt (Fetch) holt sich der
+          Prozessor den nächsten Befehl aus dem Arbeitsspeicher, welcher der nächste Befehl ist, wird vom Programm Counter (PC) gesteuert. 
+          Der nächste Schritt ist das Dekodieren (Decode), weil der Aktuelle Befehl in Maschinensprache (Binärform) vor, also muss der erst 
+          vom Steuerwerk (Control Unit, CU) in Signalsprache übersetzt werden. Jetzt weiß die CPU, dass es sich ein Rechenbefehl, ein 
+          Speicherzugriff oder ein Sprung im Programm handelt. Nachdem der Befehl mit Hilfe des Rechenwerkes (ALU = Arithmetic Logic Unit) 
+          ausgeführt wurde wird das Ergebnis zurückgeschrieben (Write Back) und in einem Register, im Cache oder im RAM gespeichert. 
+          Nur beginnt der Maschinenzyklus von vorne.</p>
+      <h3>2.2	Steuerung aller Komponenten</h3>
+      <p>Um mit allen Komponenten im Computer zu kommunizieren, benutzt die CPU so genannte Busse (Datenleitungen auf dem Mainboard). 
+          Über den Datenbus werden Daten transportiert und damit der Prozessor auch weiß, wo die daten hinmüssen, wird zusätzlich über 
+          den Adressbus die richtige Speicher Adresse gesendet. Uber die Busse fließen alle Informationen zwischen den Komponenten 
+          eines PCs und dem Prozessor hin und her. Um sich das Ganze ein wenig besser vorzustellen kann man sagen das die daten 
+          Fahrgäste sind, die alle eine Nummer haben (Adresse) damit sie wissen, wo sie “aussteigen“ müssen, hat jede Haltestelle 
+          im Computer ebenfalls eine Nummer.</p>
+      <br>
+      <h2>3.	Aufbau der CPU</h2>
+      <h3>3.1	Rechenwerk (ALU)</h3>
+      <p>In der ALU (Arithmetic Logic Unit) werden die grundlegenden Operationen jedes Befehles verarbeitet, sie ist das Rechenwerk 
+          des Computers. Sie führt je nach Aufgabe arithmetische Operationen (z.B. +, -, ×, ÷) und logische Operatoren 
+          (UND, ODER, NICHT, Vergleiche) aus. Abhängig vom Steuer Signal entscheidet dann der Multiplexer (MUX) welches Ergebnis 
+          (Aryhmetisch oder logisch) zum Ausgang weitergegeben wird.</p>
+      <h3>3.2 Steuerwerk (CU)</h3>
+      <p>Das Steuerwerk (Control Unit, CU) rechnet nicht selbst es steuert, wann und wie die ALU, Register, Speicher und Busse 
+          arbeiten müssen. Die CU holt sich den Maschinenbefehl aus dem Arbeitsspeicher und entscheidet dann welche Operation 
+          gefordert ist. Das heißt das Steuerwerk entscheidet, ob die ALU Berechnungen, ein Register Werte übernehmen oder etwas 
+          in den Speicher geschrieben werden soll.</p>
+      <h3>3.2	Register und Cache</h3>
+      <p>Register sind sehr kleine, aber schnelle Speicherzellen direkt auf der CPU. Sie sind meistens nur wenige Bit oder Byte 
+          groß und der Zugriff aus die dauert nur einen CPU tackt (schneller geht es nicht). Ein Prozessor hat meistens nur wenige 
+          duzend bis einige hundert Register. Es gibt verschiedene Register, wie das Allgemeine Register (General Purpose), welches 
+          Werte für Berechnungen bereithält (z.B. Zahl A, Zahl B), den Programm Counter (PC), der zeigt an welcher Stelle im Programm 
+          der nächste Befehl liegt oder das Instruktion Register (IR), welches den gerade aktiven Befehl speichert. Der Cache Speicher 
+          hingegen ist ein Zwischenspeicher oder Puffer für die CPU, weil diese viel schneller arbeitet als der RAM. Damit der Prozessor 
+          nicht jedes Mal auf den RAM warten muss und er deswegen oft leer stehen würde, werden Daten im Cache zwischen gepuffert. Im Grunde 
+          genommen sorgt der Cache dafür das der Prozessor nicht ständig vom RAM ausgebremst wird.</p>
+      <br>
+      <h2>4.	Arten von CPUs </h2>
+      <h3>4.1	Single- Core / Multi- Core</h3>
+      <p>Ein Single-Core Prozessor ist eine CPU mit nur einem Rechenkern. Diese Prozessoren waren typisch für die 80er, 90er und 
+          frühen 2000er Jahre. Sie können immer nur eine Befehlsfolge gleichzeitig ausführen und arbeiten im Klassischen Maschinenzyklus.
+          Die einzigen Vorteile sind ihr einfacher Aufbau und der geringe Stromverbrauch (zumindest früher). Ein Multi-Core Prozessor 
+          hat hingegen mehrere Kerne, die unabhängig voneinander Befehle verarbeiten können. Vorteile sind, dass man mehrere Programme 
+          gleichzeitig laufen lassen kann und dass sie eine gute Energieeffizienz haben, dar mehrere kerne mit geringerer Takt Frequenz 
+          oft weniger Strom verbrauchen als ein einzelner hochgetakteter Kern. Nachteile sind jedoch eine höhere Wärmeentwicklung 
+          aufgrund der Komplexen Architektur, denn noch sind multi- Core Prozessoren heutiger Standard.</p>
+      <br>
+      <h2>5.	Leistungsfaktoren</h2>
+      <h3>5.1	Taktfrequenz</h3>
+      <p>Eine CPU arbeitet mit Takten. Die Takte werden vom Taktgeber (CPU) vorgegeben und in jedem Takt kann die CPU einen 
+          Arbeitsschritt im Maschinenzyklus durchführen. Die Taktfrequenz gibt an wie viele solcher Zyklen pro Sekunde durchgeführt 
+          werden können, das heißt das bei einer Taktfrequenz von 1 Hz (Hertz) 1 Zyklus pro Sekunde stattfindet, bei einer Frequenz 
+          von 1 GHz (Gigahertz) sind es schon 1 Milliarde Zyklen. Moderne CPUs Takten meist zwischen 2 und 6 GHz und CPUs in 
+          Smartphones meist mit 1,5 bis 3,5 GHz. Außerdem passen Moderne CPUs ihre Taktfrequenz dynamisch an, um bei Leerlauf 
+          Strom zu sparen oder mehr Leistung bei mehr last zu erzeugen. Hohe Taktfrequenzen erzeugen auch mehr Wärme außerdem wird bei 
+          einer sehr hohen Frequenz die Synchronisation im Chip immer schwieriger, deswegen wird heute eher auf mehr Kerne und eine 
+          effizientere Architektur und nicht auf Taktsteigerung.</p>
+      <h3>5.2	Kerne</h3>
+      <p>Ein Kern ist eine vollständige Recheneinheit in einer CPU. Jeder Kern enthält ein Steuerwerk, eine ALU, ein Register und 
+          meistens eigene Caches. Jeder Kern kann an einem eigenen Programm oder an einem Teil einer Aufgabe Arbeiten, diese Aufgaben 
+          werden vom Betriebssystem automatisch an die Kerne verteilt. Anwendungen, die besonders viel Leistung erfordern sind 
+          multithreaded und nutzen alle kerne gleichzeitig, wobei einfachere Programme oft nur 1- 2 Kerne verwenden. Verschiedene 
+          arten von Prozessoren haben unterschiedlich viele Kerne, was an ihrem Anwendungsbereich liegt. Desktop PCs haben in der 
+          Regel 4 bis 16 kerne und Workstations/Server können 32 bis 128 kerne haben, Smartphones hab meist 6 bis 12 Kerne. </p>
+    </section>
+
+  </main>
+  
+  <!--Schlusszeile der Seite mit Rechtlichem und Informationen--------------------------------------------------->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2025 Dein Firmenname. Alle Rechte vorbehalten.</p>
+      <nav class="footer-nav">
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+        <a href="#">Kontakt</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!--Java Skript für die Steuerung des Menus-->
+  <script>
+  document.addEventListener("click", function(e) {
+    document.querySelectorAll(".menu[open]").forEach(menu => {
+      const summary = menu.querySelector("summary");
+
+      if (!menu.contains(e.target)) {
+        menu.removeAttribute("open");
+      }
+    });
+  });
+  </script>
+
+  <!--Java Skript Einbindung um auf anderen Seiten nach Suchbegriffe zu finden-->
+  <script src="scripts/site-search.js"></script>
+
+  <!--Java Skript Einbindung um beim anklicken eines Suchbegriffes an genau diese Stelle inerhalb aller Seiten zu Springen-->
+  <script src="scripts/jump-to.js"></script>
+
+
+  <script>
+    document.getElementById('btn-print')?.addEventListener('click', () => {
+      window.print();
+    });
+  </script>
+
+</body>
+</html>
